@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "569137739867",
+    "project_id": "projectlens-6f123",
+    "storage_bucket": "projectlens-6f123.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:569137739867:android:8a205d99df54b8296e277e",
+        "android_client_info": {
+          "package_name": "com.example.project_lens"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "569137739867-sm18ouc43dcatle2q1u6e7c2t1mtt6ju.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClTqnNFYKVRPbOar2pvGhOCoMH7twiRXo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "569137739867-sm18ouc43dcatle2q1u6e7c2t1mtt6ju.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "569137739867-9c6hfu1crtgasi4e8m28ap70na4l0uc9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.projectLens"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:569137739867:android:d694e3a9e2785c006e277e",
+        "android_client_info": {
+          "package_name": "com.example.projectlens"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "569137739867-sm18ouc43dcatle2q1u6e7c2t1mtt6ju.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClTqnNFYKVRPbOar2pvGhOCoMH7twiRXo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "569137739867-sm18ouc43dcatle2q1u6e7c2t1mtt6ju.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "569137739867-9c6hfu1crtgasi4e8m28ap70na4l0uc9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.projectLens"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
